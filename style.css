@@ -1,0 +1,424 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #fff;
+  background: radial-gradient(ellipse at bottom, #0d1b2a, #000);
+  overflow-x: hidden;
+}
+
+/* ===== Header ===== */
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #00b4d8;
+}
+
+/* ===== Menu ===== */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00b4d8;
+}
+
+/* ===== Menu hambúrguer ===== */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-toggle .bar {
+  width: 25px;
+  height: 3px;
+  background-color: #fff;
+}
+
+/* ===== Hero ===== */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url("./img/FUNDO.jpg") no-repeat center center/cover;
+}
+
+.highlight {
+  color: #00b4d8;
+}
+
+button {
+  margin-top: 20px;
+  background: #00b4d8;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0096c7;
+}
+
+a{
+  text-decoration: none;
+}
+
+/* ===== Sections ===== */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.dark {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Sobre Mim ===== */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.about-photo img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #00b4d8;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+/* serviços */
+
+#services {
+  padding: 80px 20px; /* 80px em cima e embaixo, 20px nas laterais */
+  text-align: center;
+}
+
+#services h2 {
+  margin-bottom: 40px; /* separa o título dos cards */
+}
+
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 25px 20px 20px;
+  border-radius: 15px;
+  width: 250px;
+  text-align: center;
+  transition: 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00b4d8;
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #00b4d8;
+}
+
+
+/* ===== Projetos ===== */
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 15px;
+}
+
+.project {
+  width: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+  background: rgba(255,255,255,0.05);
+  text-align: center;
+  padding: 10px;
+}
+
+.project:hover {
+  transform: scale(1.05);
+}
+
+.project img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.project h3 {
+  margin-top: 10px;
+}
+
+/* ===== Botão WhatsApp flutuante ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 65px;
+  height: 65px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  transition: 0.3s;
+  z-index: 99;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-float img {
+  width: 38px;
+}
+
+/* ===== Cursor Canvas ===== */
+#cursor-effect {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ===== Contato ===== */
+.contact {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #222;
+  color: #fff;
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.contact-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.2s;
+}
+
+.contact-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.contact-btn:hover {
+  transform: translateY(-5px);
+}
+
+.contact-btn.github {
+  background-color: #333;
+  color: #fff;
+}
+
+.contact-btn.linkedin {
+  background-color: #0077b5;
+  color: #fff;
+}
+
+.contact-btn.whatsapp {
+  background-color: #25d366;
+  color: #fff;
+}
+
+.meu-nome{
+  color: #20a6ee;
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+  nav ul {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.95);
+    width: 200px;
+    max-height: 0;
+    overflow: hidden;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 10px;
+    transition: max-height 0.3s ease-in-out;
+    z-index: 1000;
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  nav ul.active {
+    max-height: 500px;
+    padding: 20px 10px;
+  }
+
+  nav ul li {
+    margin: 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-photo img {
+    width: 180px;
+    height: 180px;
+  }
+}
+:target::before {
+  content: "";
+  display: block;
+  height: 80px; /* altura do header */
+  margin-top: -80px; /* negativo do header */
+  visibility: hidden;
+}
+.ver-mais {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,180,216,0.1);
+  border: 2px dashed #00b4d8;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ver-mais:hover {
+  background: rgba(0,180,216,0.2);
+  transform: scale(1.05);
+}
+
+.ver-mais-content h3 {
+  color: #00b4d8;
+  margin-bottom: 5px;
+}
+
+.ver-mais-content p {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 20px 20px 20px;
+  text-align: center;
+  border-top: 2px solid #00b4d8;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-info h3 {
+  color: #00b4d8;
+  margin-bottom: 10px;
+}
+
+.footer-info p {
+  font-size: 0.9rem;
+  color: #ccc;
+  max-width: 500px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-socials a img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s;
+}
+
+.footer-socials a:hover img {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #888;
+}
